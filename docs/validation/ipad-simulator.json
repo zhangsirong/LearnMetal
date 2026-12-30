@@ -1,0 +1,888 @@
+{
+  "checks": [
+    "目录与边界",
+    "宽窄布局",
+    "暂停与继续",
+    "视锥六个面",
+    "重建尺寸与资源释放",
+    "游戏碰撞、增益、胜负与重开",
+    "原生界面"
+  ],
+  "errors": [],
+  "gpu": "Apple iOS simulator GPU",
+  "metalAPIValidation": true,
+  "os": "Version 27.3 (Build 24C64)",
+  "platform": "iOS Simulator",
+  "results": [
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 0,
+      "id": 1,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 12800,
+      "id": 2,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 25600,
+      "id": 3,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 25600,
+      "id": 4,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 11982,
+      "id": 5,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "animation": 12800,
+      "baselineChangedPixels": 0,
+      "foreground": 12800,
+      "id": 6,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 12800,
+      "id": 7,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 25600,
+      "id": 8,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 25600,
+      "id": 9,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 25600,
+      "id": 10,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 25600,
+      "id": 11,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "animation": 25898,
+      "baselineChangedPixels": 0,
+      "foreground": 25596,
+      "id": 12,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 9850,
+      "id": 13,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "animation": 30675,
+      "baselineChangedPixels": 0,
+      "foreground": 27778,
+      "id": 14,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "animation": 49128,
+      "baselineChangedPixels": 0,
+      "foreground": 65699,
+      "id": 15,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "animation": 22194,
+      "baselineChangedPixels": 0,
+      "foreground": 13129,
+      "id": 16,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 33698,
+      "id": 17,
+      "passed": true,
+      "passes": [
+        "Basics"
+      ]
+    },
+    {
+      "animation": 1978,
+      "baselineChangedPixels": 0,
+      "foreground": 10732,
+      "id": 18,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "animation": 10706,
+      "baselineChangedPixels": 0,
+      "foreground": 10111,
+      "id": 19,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "animation": 10794,
+      "baselineChangedPixels": 0,
+      "foreground": 10111,
+      "id": 20,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "animation": 10555,
+      "baselineChangedPixels": 0,
+      "foreground": 10111,
+      "id": 21,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "animation": 34004,
+      "baselineChangedPixels": 0,
+      "foreground": 36094,
+      "id": 22,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 33641,
+      "id": 23,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "animation": 26066,
+      "baselineChangedPixels": 0,
+      "foreground": 34615,
+      "id": 24,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 33646,
+      "id": 25,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 34095,
+      "id": 26,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "animation": 20505,
+      "baselineChangedPixels": 0,
+      "foreground": 12552,
+      "id": 27,
+      "passed": true,
+      "passes": [
+        "Lighting"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 9056,
+      "id": 28,
+      "passed": true,
+      "passes": [
+        "Windmill"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 30838,
+      "id": 29,
+      "passed": true,
+      "passes": [
+        "Windmill"
+      ]
+    },
+    {
+      "animation": 11237,
+      "baselineChangedPixels": 0,
+      "foreground": 30838,
+      "id": 30,
+      "passed": true,
+      "passes": [
+        "Windmill"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 35324,
+      "id": 31,
+      "passed": true,
+      "passes": [
+        "Visibility"
+      ]
+    },
+    {
+      "animation": 33978,
+      "baselineChangedPixels": 0,
+      "foreground": 36006,
+      "id": 32,
+      "passed": true,
+      "passes": [
+        "Visibility"
+      ]
+    },
+    {
+      "animation": 31733,
+      "baselineChangedPixels": 0,
+      "foreground": 36197,
+      "id": 33,
+      "passed": true,
+      "passes": [
+        "Visibility"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 35113,
+      "id": 34,
+      "passed": true,
+      "passes": [
+        "Visibility"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 18534,
+      "id": 35,
+      "passed": true,
+      "passes": [
+        "Visibility",
+        "sobel"
+      ]
+    },
+    {
+      "animation": 51236,
+      "baselineChangedPixels": 42,
+      "foreground": 101639,
+      "id": 36,
+      "passed": true,
+      "passes": [
+        "paintSky",
+        "sky"
+      ]
+    },
+    {
+      "animation": 19201,
+      "baselineChangedPixels": 0,
+      "foreground": 11984,
+      "id": 37,
+      "passed": true,
+      "passes": [
+        "Submission"
+      ]
+    },
+    {
+      "animation": 10324,
+      "baselineChangedPixels": 0,
+      "foreground": 15576,
+      "id": 38,
+      "passed": true,
+      "passes": [
+        "Submission"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 33160,
+      "id": 39,
+      "passed": true,
+      "passes": [
+        "Submission"
+      ]
+    },
+    {
+      "animation": 16279,
+      "baselineChangedPixels": 0,
+      "foreground": 13585,
+      "id": 40,
+      "passed": true,
+      "passes": [
+        "Submission"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 7492,
+      "id": 41,
+      "passed": true,
+      "passes": [
+        "Samples 1",
+        "Samples 4",
+        "compareSamples"
+      ]
+    },
+    {
+      "animation": 24464,
+      "baselineChangedPixels": 0,
+      "foreground": 94400,
+      "id": 42,
+      "passed": true,
+      "passes": [
+        "gloss"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 88320,
+      "id": 43,
+      "passed": true,
+      "passes": [
+        "gammaBands"
+      ]
+    },
+    {
+      "animation": 11076,
+      "baselineChangedPixels": 0,
+      "foreground": 70473,
+      "id": 44,
+      "passed": true,
+      "passes": [
+        "Shadow 0",
+        "Lit courtyard"
+      ]
+    },
+    {
+      "animation": 39831,
+      "baselineChangedPixels": 0,
+      "foreground": 70473,
+      "id": 45,
+      "passed": true,
+      "passes": [
+        "Shadow 0",
+        "Shadow 1",
+        "Shadow 2",
+        "Shadow 3",
+        "Shadow 4",
+        "Shadow 5",
+        "Lit courtyard"
+      ]
+    },
+    {
+      "animation": 86572,
+      "baselineChangedPixels": 0,
+      "foreground": 92648,
+      "id": 46,
+      "passed": true,
+      "passes": [
+        "brickNormals",
+        "brickWall"
+      ]
+    },
+    {
+      "animation": 99962,
+      "baselineChangedPixels": 0,
+      "foreground": 95577,
+      "id": 47,
+      "passed": true,
+      "passes": [
+        "brickNormals",
+        "brickWall"
+      ]
+    },
+    {
+      "animation": 940,
+      "baselineChangedPixels": 0,
+      "foreground": 51262,
+      "id": 48,
+      "passed": true,
+      "passes": [
+        "neon",
+        "toneMap"
+      ]
+    },
+    {
+      "animation": 8487,
+      "baselineChangedPixels": 0,
+      "foreground": 55840,
+      "id": 49,
+      "passed": true,
+      "passes": [
+        "neon",
+        "filterBright",
+        "filterBright",
+        "toneMap"
+      ]
+    },
+    {
+      "animation": 45199,
+      "baselineChangedPixels": 0,
+      "foreground": 101126,
+      "id": 50,
+      "passed": true,
+      "passes": [
+        "G-buffer",
+        "deferredLight"
+      ]
+    },
+    {
+      "baselineChangedPixels": 15,
+      "foreground": 69986,
+      "id": 51,
+      "passed": true,
+      "passes": [
+        "G-buffer",
+        "occlusion"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 95480,
+      "id": 52,
+      "passed": true,
+      "passes": [
+        "microfacet"
+      ]
+    },
+    {
+      "animation": 13147,
+      "baselineChangedPixels": 0,
+      "foreground": 84160,
+      "id": 53,
+      "passed": true,
+      "passes": [
+        "microfacet"
+      ]
+    },
+    {
+      "baselineChangedPixels": 22,
+      "foreground": 98478,
+      "id": 54,
+      "passed": true,
+      "passes": [
+        "paintSky",
+        "convolveSky",
+        "illustrateIBL"
+      ]
+    },
+    {
+      "baselineChangedPixels": 23,
+      "foreground": 98478,
+      "id": 55,
+      "passed": true,
+      "passes": [
+        "paintSky",
+        "convolveSky",
+        "convolveSky",
+        "convolveSky",
+        "convolveSky",
+        "convolveSky",
+        "convolveSky",
+        "convolveSky",
+        "integrateBRDF",
+        "illustrateIBL"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 18208,
+      "id": 56,
+      "passed": true,
+      "passes": [
+        "Glyphs"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 15445,
+      "id": 57,
+      "passed": true,
+      "passes": [
+        "Glyphs"
+      ]
+    },
+    {
+      "animation": 4490,
+      "baselineChangedPixels": 0,
+      "foreground": 11431,
+      "id": 58,
+      "passed": true,
+      "passes": [
+        "Sprites",
+        "HUD"
+      ]
+    },
+    {
+      "animation": 4269,
+      "baselineChangedPixels": 0,
+      "foreground": 2864,
+      "id": 59,
+      "passed": true,
+      "passes": [
+        "Sprites"
+      ]
+    },
+    {
+      "animation": 3789,
+      "baselineChangedPixels": 0,
+      "foreground": 16123,
+      "id": 60,
+      "passed": true,
+      "passes": [
+        "Sprites"
+      ]
+    },
+    {
+      "animation": 4198,
+      "baselineChangedPixels": 0,
+      "foreground": 7007,
+      "id": 61,
+      "passed": true,
+      "passes": [
+        "Sprites"
+      ]
+    },
+    {
+      "animation": 4524,
+      "baselineChangedPixels": 0,
+      "foreground": 8033,
+      "id": 62,
+      "passed": true,
+      "passes": [
+        "Sprites"
+      ]
+    },
+    {
+      "animation": 6501,
+      "baselineChangedPixels": 0,
+      "foreground": 9883,
+      "id": 63,
+      "passed": true,
+      "passes": [
+        "Sprites"
+      ]
+    },
+    {
+      "animation": 4513,
+      "baselineChangedPixels": 0,
+      "foreground": 9955,
+      "id": 64,
+      "passed": true,
+      "passes": [
+        "Sprites"
+      ]
+    },
+    {
+      "animation": 5522,
+      "baselineChangedPixels": 0,
+      "foreground": 10186,
+      "id": 65,
+      "passed": true,
+      "passes": [
+        "Sprites"
+      ]
+    },
+    {
+      "animation": 5455,
+      "baselineChangedPixels": 0,
+      "foreground": 100559,
+      "id": 66,
+      "passed": true,
+      "passes": [
+        "Sprites",
+        "scanlines"
+      ]
+    },
+    {
+      "animation": 5914,
+      "baselineChangedPixels": 0,
+      "foreground": 100559,
+      "id": 67,
+      "passed": true,
+      "passes": [
+        "Sprites",
+        "scanlines"
+      ]
+    },
+    {
+      "animation": 5907,
+      "baselineChangedPixels": 0,
+      "foreground": 100600,
+      "id": 68,
+      "passed": true,
+      "passes": [
+        "Sprites",
+        "scanlines",
+        "HUD"
+      ]
+    },
+    {
+      "animation": 5897,
+      "baselineChangedPixels": 0,
+      "foreground": 100612,
+      "id": 69,
+      "passed": true,
+      "passes": [
+        "Sprites",
+        "scanlines",
+        "HUD"
+      ]
+    },
+    {
+      "animation": 5889,
+      "baselineChangedPixels": 0,
+      "foreground": 100612,
+      "id": 70,
+      "passed": true,
+      "passes": [
+        "Sprites",
+        "scanlines",
+        "HUD"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 37300,
+      "id": 71,
+      "orderDifference": 10574,
+      "passed": true,
+      "passes": [
+        "Alpha"
+      ]
+    },
+    {
+      "baselineChangedPixels": 0,
+      "foreground": 37300,
+      "id": 72,
+      "orderDifference": 0,
+      "passed": true,
+      "passes": [
+        "Weighted",
+        "composite"
+      ]
+    },
+    {
+      "animation": 11642,
+      "baselineChangedPixels": 0,
+      "foreground": 12793,
+      "id": 73,
+      "passed": true,
+      "passes": [
+        "Skin"
+      ]
+    },
+    {
+      "animation": 14821,
+      "baselineChangedPixels": 0,
+      "foreground": 75922,
+      "id": 74,
+      "passed": true,
+      "passes": [
+        "Shadow 0",
+        "Shadow 1",
+        "Lit courtyard"
+      ]
+    },
+    {
+      "animation": 8993,
+      "baselineChangedPixels": 0,
+      "foreground": 7699,
+      "id": 75,
+      "passed": true,
+      "passes": [
+        "Scene"
+      ]
+    },
+    {
+      "animation": 23597,
+      "baselineChangedPixels": 0,
+      "foreground": 70406,
+      "id": 76,
+      "passed": true,
+      "passes": [
+        "Scene"
+      ]
+    },
+    {
+      "animation": 19809,
+      "baselineChangedPixels": 0,
+      "foreground": 34506,
+      "id": 77,
+      "passed": true,
+      "passes": [
+        "Scene"
+      ]
+    },
+    {
+      "animation": 34206,
+      "baselineChangedPixels": 0,
+      "foreground": 34463,
+      "id": 78,
+      "passed": true,
+      "passes": [
+        "Scene"
+      ]
+    },
+    {
+      "animation": 12180,
+      "baselineChangedPixels": 0,
+      "foreground": 6639,
+      "id": 79,
+      "passed": true,
+      "passes": [
+        "Submission"
+      ]
+    },
+    {
+      "animation": 42976,
+      "baselineChangedPixels": 88,
+      "foreground": 99503,
+      "id": 80,
+      "passed": true,
+      "passes": [
+        "zeroGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "advanceGrid",
+        "water"
+      ]
+    },
+    {
+      "animation": 5390,
+      "baselineChangedPixels": 0,
+      "foreground": 72534,
+      "id": 81,
+      "passed": true,
+      "passes": [
+        "neon",
+        "filterBright",
+        "filterBright",
+        "filterBright",
+        "filterBright",
+        "filterBright",
+        "upsample",
+        "upsample",
+        "upsample",
+        "upsample",
+        "toneMap"
+      ]
+    },
+    {
+      "animation": 44093,
+      "baselineChangedPixels": 0,
+      "foreground": 67239,
+      "id": 82,
+      "passed": true,
+      "passes": [
+        "areaLight"
+      ]
+    }
+  ],
+  "size": 320,
+  "sourceCommit": "c4e179eda4f8feda854570efa7ec968db1d51f97",
+  "target": "iPad Pro 11-inch (M5) simulator",
+  "time": 0.38
+}

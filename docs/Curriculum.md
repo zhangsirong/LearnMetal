@@ -1,6 +1,6 @@
 # LearnMetal 课程对照表
 
-课号和分组沿用 [LearnOpenGLES 的课程目录](https://github.com/zhangsirong/LearnOpenGLES/blob/fe6125c53e8db756ce776cff35b608b8ad63178e/LearnOpenGLES/LearnOpenGLES/LSLesson.m)。每课可以对照原教程和 OpenGL ES 版的 iPhone 渲染图。这里的参考图来自原仓库，Metal 的运行结果需在各平台单独验证。
+课号和分组沿用 [LearnOpenGLES 的课程目录](https://github.com/zhangsirong/LearnOpenGLES/blob/fe6125c53e8db756ce776cff35b608b8ad63178e/LearnOpenGLES/LearnOpenGLES/LSLesson.m)。每课可以对照原教程和 OpenGL ES 版的 iPhone 渲染图。这里的参考图来自原仓库。Metal 版可查看 [iPhone 真机图与逐课讲解](../README.md#逐课看图)、[Mac 渲染图](mac)和[实测报告](Verification.md)。
 
 ## 入门
 
