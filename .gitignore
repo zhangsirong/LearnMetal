@@ -1,0 +1,19 @@
+# Local Xcode and Swift build products
+/build/
+/DerivedData/
+.build/
+.swiftpm/xcode/xcuserdata/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+*.xcarchive
+*.dSYM
+*.ipa
+.DS_Store
+
+# Local signing and development settings
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+Local.xcconfig
