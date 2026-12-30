@@ -1,0 +1,8 @@
+{
+  "indentation": {"spaces": 4},
+  "indentConditionalCompilationBlocks": false,
+  "lineLength": 104,
+  "maximumBlankLines": 1,
+  "respectsExistingLineBreaks": true,
+  "prioritizeKeepingFunctionOutputTogether": true
+}

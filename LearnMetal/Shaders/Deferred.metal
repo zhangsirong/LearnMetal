@@ -1,8 +1,9 @@
 #include "Common.h"
 
 // Neon
-fragment float4 neon(Screen in [[stage_in]],constant Uniforms &u [[buffer(1)]]){
-float2 uv=float2(in.uv.x,1-in.uv.y);float time=u.params.y;
+fragment float4 neon(Screen in [[stage_in]], constant Uniforms &u [[buffer(1)]]) {
+    float2 uv = float2(in.uv.x, 1 - in.uv.y);
+    float time = u.params.y;
     float2 p = 2.0 * uv - 1.0;
     float r = length(p);
     float3 c = float3(.003, .009, .023);
@@ -18,8 +19,12 @@ float2 uv=float2(in.uv.x,1-in.uv.y);float time=u.params.y;
 }
 
 // Tone
-fragment float4 toneMap(Screen in [[stage_in]],constant Uniforms &u [[buffer(1)]], texture2d<float> scene [[texture(0)]],texture2d<float> glow [[texture(1)]]){
-float2 uv=in.uv;float mode=u.params.x;
+fragment float4 toneMap(Screen in [[stage_in]],
+                        constant Uniforms &u [[buffer(1)]],
+                        texture2d<float> scene [[texture(0)]],
+                        texture2d<float> glow [[texture(1)]]) {
+    float2 uv = in.uv;
+    float mode = u.params.x;
     float3 c = scene.sample(linearClamp, uv).rgb;
     if (uv.x > .5 && mode > 0.0)
         c += glow.sample(linearClamp, uv).rgb * (mode == 1.0 ? .72 : .24);
@@ -31,26 +36,30 @@ float2 uv=in.uv;float mode=u.params.x;
 }
 
 // Blur
-float3 sampleLight(texture2d<float> source,float3 axis,float2 p) {
+float3 sampleLight(texture2d<float> source, float3 axis, float2 p) {
     float3 c = source.sample(linearClamp, p).rgb;
     return axis.z > .5 ? c * smoothstep(.85, 1.5, max(c.r, max(c.g, c.b))) : c;
 }
 
-fragment float4 filterBright(Screen in [[stage_in]],constant Uniforms &u [[buffer(1)]], texture2d<float> source [[texture(0)]]){
-float2 uv=in.uv;float3 axis=u.params.xyz;
+fragment float4 filterBright(Screen in [[stage_in]],
+                             constant Uniforms &u [[buffer(1)]],
+                             texture2d<float> source [[texture(0)]]) {
+    float2 uv = in.uv;
+    float3 axis = u.params.xyz;
     float3 sum = float3(0);
     if (axis.x * axis.y > .5) {
         // 3×3 帐篷核，中心权重 4，边缘 2，四角 1。
         float2 texel = 1.0 / float2(source.get_width());
         for (int x = -1; x <= 1; x++)
             for (int y = -1; y <= 1; y++) {
-                sum += sampleLight(source,axis,uv + texel * float2(x, y)) * float((2 - abs(x)) * (2 - abs(y))) / 16.0;
+                sum += sampleLight(source, axis, uv + texel * float2(x, y)) *
+                       float((2 - abs(x)) * (2 - abs(y))) / 16.0;
             }
     } else {
         float weight = 0.0;
         for (int i = -7; i <= 7; i++) {
             float w = exp(-float(i * i) / 21.0);
-            sum += w * sampleLight(source,axis,uv + float(i) * axis.xy / 112.0);
+            sum += w * sampleLight(source, axis, uv + float(i) * axis.xy / 112.0);
             weight += w;
         }
         sum /= weight;
@@ -59,11 +68,18 @@ float2 uv=in.uv;float3 axis=u.params.xyz;
 }
 
 // Deferred
-fragment float4 deferredLight(Screen in [[stage_in]],constant Uniforms &u [[buffer(1)]], texture2d<float> colors [[texture(0)]],texture2d<float> normals [[texture(1)]],texture2d<float> positions [[texture(2)]]){
-float2 uv=in.uv;float time=u.params.y;float4x4 view=u.vp;
+fragment float4 deferredLight(Screen in [[stage_in]],
+                              constant Uniforms &u [[buffer(1)]],
+                              texture2d<float> colors [[texture(0)]],
+                              texture2d<float> normals [[texture(1)]],
+                              texture2d<float> positions [[texture(2)]]) {
+    float2 uv = in.uv;
+    float time = u.params.y;
+    float4x4 view = u.vp;
     bool preview = uv.x < 1.0 / 3.0;
     float2 p = preview ? fract(uv * 3.0) : uv - float2(.16, 0);
-    float3 c = colors.sample(linearClamp, p).rgb, n = normals.sample(linearClamp, p).rgb, P = positions.sample(linearClamp, p).rgb;
+    float3 c = colors.sample(linearClamp, p).rgb, n = normals.sample(linearClamp, p).rgb,
+           P = positions.sample(linearClamp, p).rgb;
     if (preview) {
         c = uv.y < .333 ? c : uv.y < .666 ? n * .5 + .5 : P * .095 + float3(.5, .5, 1);
         if (fract(3.0 * uv.y) < .018 || uv.x > .327)
@@ -83,8 +99,13 @@ float2 uv=in.uv;float time=u.params.y;float4x4 view=u.vp;
 }
 
 // Occlusion
-fragment float4 occlusion(Screen in [[stage_in]],constant Uniforms &u [[buffer(1)]], texture2d<float> colors [[texture(0)]],texture2d<float> normals [[texture(1)]],texture2d<float> positions [[texture(2)]]){
-float2 uv=in.uv;float4x4 projection=u.vp;
+fragment float4 occlusion(Screen in [[stage_in]],
+                          constant Uniforms &u [[buffer(1)]],
+                          texture2d<float> colors [[texture(0)]],
+                          texture2d<float> normals [[texture(1)]],
+                          texture2d<float> positions [[texture(2)]]) {
+    float2 uv = in.uv;
+    float4x4 projection = u.vp;
     float3 P = positions.sample(nearestClamp, uv).rgb, n = normals.sample(nearestClamp, uv).rgb;
     if (P.z >= 0.0) {
         return float4(.1, .16, .22, 1);
@@ -97,8 +118,8 @@ float2 uv=in.uv;float4x4 projection=u.vp;
         float3 ray = float3(sqrt(1.0 - z * z) * float2(cos(angle), sin(angle)), z);
         float3 Q = P + basis * ray * (.12 + .5 * fract(float(i) * .37));
         float4 projected = projection * float4(Q, 1);
-        float2 uvQ = .5 + float2(.5,-.5) * projected.xy / projected.w;
-        if (any(abs(uvQ-.5)>float2(.5)))
+        float2 uvQ = .5 + float2(.5, -.5) * projected.xy / projected.w;
+        if (any(abs(uvQ - .5) > float2(.5)))
             continue;
         float depth = positions.sample(nearestClamp, uvQ).z;
         blocked += step(Q.z + .022, depth) * (1.0 - smoothstep(.54, 1.1, abs(depth - P.z)));
@@ -113,14 +134,20 @@ struct GBuffer {
     float4 normal [[color(1)]];
     float4 position [[color(2)]];
 };
-fragment GBuffer geometryPass(Raster in [[stage_in]],constant float4x4& view [[buffer(2)]]) {
-    return {in.color,float4(normalize((view*float4(in.normal,0)).xyz),1),view*float4(in.world,1)};
+
+fragment GBuffer geometryPass(Raster in [[stage_in]], constant float4x4 &view [[buffer(2)]]) {
+    return {
+        in.color, float4(normalize((view * float4(in.normal, 0)).xyz), 1), view * float4(in.world, 1)};
 }
-fragment float4 upsample(Screen in [[stage_in]],texture2d<float> small [[texture(0)]],texture2d<float> original [[texture(1)]]) {
-    float3 c=0;
-    for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++){
-        float2 uv=in.uv+float2(i,j)/float(small.get_width());
-        c+=small.sample(linearClamp,uv).rgb*float((2-abs(i))*(2-abs(j)))/16.f;
-    }
-    return float4(c+original.sample(linearClamp,in.uv).rgb,1);
+
+fragment float4 upsample(Screen in [[stage_in]],
+                         texture2d<float> small [[texture(0)]],
+                         texture2d<float> original [[texture(1)]]) {
+    float3 c = 0;
+    for (int i = -1; i <= 1; i++)
+        for (int j = -1; j <= 1; j++) {
+            float2 uv = in.uv + float2(i, j) / float(small.get_width());
+            c += small.sample(linearClamp, uv).rgb * float((2 - abs(i)) * (2 - abs(j))) / 16.f;
+        }
+    return float4(c + original.sample(linearClamp, in.uv).rgb, 1);
 }
