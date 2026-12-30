@@ -29,18 +29,18 @@ struct Frame {
 
     // 一次 pass 共用一组附件，可在内部切换多个管线和深度状态。
     func render(_ name:String, to colors:[MTLTexture]?=nil, clear:MTLClearColor=navy, depth:MTLTexture?=nil,
-                slice:Int=0, resolve:MTLTexture?=nil, load:Bool=false, _ body:(Pass)throws->Void)throws{
+                depthSlice:Int=0, resolve:MTLTexture?=nil, load:Bool=false, _ body:(Pass)throws->Void)throws{
         let textures=colors ?? [output]
         let desc=MTLRenderPassDescriptor()
         for (i,texture) in textures.enumerated() {
             let a=desc.colorAttachments[i]!
-            a.texture=texture;a.slice=slice;a.loadAction=load ? .load : .clear
+            a.texture=texture;a.loadAction=load ? .load : .clear
             a.clearColor=(name=="Weighted" && i==1) ? MTLClearColorMake(1,1,1,1) : clear
             a.storeAction=resolve == nil ? .store : .multisampleResolve
             a.resolveTexture=resolve
         }
         if let depth {
-            desc.depthAttachment.texture=depth
+            desc.depthAttachment.texture=depth;desc.depthAttachment.slice=depthSlice
             desc.depthAttachment.loadAction = .clear
             desc.depthAttachment.storeAction = depth.pixelFormat == .depth32Float_stencil8 ? .dontCare : .store
             desc.depthAttachment.clearDepth=1
